@@ -1,0 +1,2 @@
+[2026-06-15 14:52:12] IP: 192.168.0.112 | UA: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 | Cookie: PHPSESSID=39466255bc206ab3b052d3683e4e1bfe
+[2026-06-15 14:52:23] IP: 192.168.0.112 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0 | Cookie: PHPSESSID=ca66380b10488299c71f316ef4f80f36
